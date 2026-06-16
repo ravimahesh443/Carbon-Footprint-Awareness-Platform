@@ -1,0 +1,452 @@
+/* =============================================
+   ECOTRACE POLISH LAYER
+   Small, focused overrides loaded after style.css.
+   ============================================= */
+
+:root {
+  --bg: #06100f;
+  --bg2: #091716;
+  --bg3: #0f211d;
+  --surface: rgba(15, 29, 25, 0.86);
+  --surface2: rgba(20, 40, 34, 0.9);
+  --border: rgba(148, 163, 184, 0.14);
+  --border2: rgba(45, 212, 191, 0.28);
+  --green: #2dd47f;
+  --green2: #19b96c;
+  --green3: #7cf3a4;
+  --lime: #b6e45b;
+  --teal: #38d4c5;
+  --text3: #9aa8a3;
+  --text4: #66736e;
+  --radius: 12px;
+  --radius2: 18px;
+  --shadow: 0 16px 42px rgba(0, 0, 0, 0.24);
+  --shadow2: 0 24px 70px rgba(0, 0, 0, 0.34);
+  --glow: 0 18px 54px rgba(45, 212, 191, 0.14);
+  --font-display: 'Plus Jakarta Sans', sans-serif;
+  --font-body: 'Inter', sans-serif;
+}
+
+html {
+  scroll-padding-top: 88px;
+}
+
+body {
+  background:
+    radial-gradient(circle at 18% 8%, rgba(45, 212, 191, 0.16), transparent 34rem),
+    radial-gradient(circle at 90% 18%, rgba(124, 243, 164, 0.1), transparent 30rem),
+    linear-gradient(180deg, #06100f 0%, #081413 44%, #06100f 100%);
+  letter-spacing: 0;
+}
+
+button,
+a,
+input {
+  -webkit-tap-highlight-color: transparent;
+}
+
+button:focus-visible,
+a:focus-visible,
+input:focus-visible {
+  outline: 3px solid rgba(124, 243, 164, 0.52);
+  outline-offset: 3px;
+}
+
+.nav {
+  padding: 12px 0;
+}
+
+.nav.scrolled {
+  background: rgba(6, 16, 15, 0.82);
+  box-shadow: 0 12px 34px rgba(0, 0, 0, 0.22);
+}
+
+.nav-inner {
+  gap: 20px;
+}
+
+.nav-links {
+  gap: 2px;
+}
+
+.nav-link {
+  border-radius: 7px;
+  padding: 7px 12px;
+}
+
+.nav-cta,
+.btn-primary,
+.btn-ghost,
+.pill,
+.filter-btn,
+.ctoggle,
+.social-btn {
+  min-height: 40px;
+}
+
+.nav-cta,
+.btn-primary {
+  box-shadow: 0 10px 28px rgba(45, 212, 127, 0.18);
+}
+
+.hero {
+  isolation: isolate;
+  padding-top: 112px;
+}
+
+.hero-inner {
+  gap: clamp(28px, 5vw, 72px);
+}
+
+.hero-content {
+  flex: 1 1 600px;
+  max-width: 660px;
+}
+
+.hero-title {
+  max-width: 11ch;
+  letter-spacing: 0;
+}
+
+.hero-sub {
+  color: #a4b5ae;
+}
+
+.hero-visual {
+  flex: 0 1 460px;
+  min-width: 320px;
+  justify-content: center;
+  padding-right: 0;
+  z-index: 1;
+}
+
+.earth-container {
+  width: clamp(300px, 32vw, 420px);
+  height: clamp(300px, 32vw, 420px);
+}
+
+.ring1 {
+  width: min(92%, 386px);
+  height: min(92%, 386px);
+}
+
+.ring2 {
+  width: min(74%, 310px);
+  height: min(74%, 310px);
+}
+
+.ring3 {
+  width: min(55%, 230px);
+  height: min(55%, 230px);
+}
+
+.earth-globe {
+  width: clamp(138px, 12vw, 168px);
+  height: clamp(138px, 12vw, 168px);
+}
+
+.dp-label {
+  backdrop-filter: blur(10px);
+  box-shadow: 0 8px 22px rgba(0, 0, 0, 0.22);
+}
+
+.orb {
+  opacity: 0.11;
+}
+
+.grid-overlay {
+  background-image:
+    linear-gradient(rgba(56, 212, 197, 0.045) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(56, 212, 197, 0.045) 1px, transparent 1px);
+}
+
+.calc-container,
+.dash-card,
+.kpi-card,
+.action-card,
+.insight-card,
+.leaderboard-card,
+.challenge-card,
+.pledge-card,
+.tips-card,
+.impact-summary {
+  background:
+    linear-gradient(180deg, rgba(255, 255, 255, 0.035), rgba(255, 255, 255, 0)),
+    var(--surface);
+  border-color: var(--border);
+  box-shadow: 0 1px 0 rgba(255, 255, 255, 0.04) inset, var(--shadow);
+}
+
+.calc-container,
+.impact-summary {
+  box-shadow: 0 1px 0 rgba(255, 255, 255, 0.05) inset, var(--shadow2);
+}
+
+.dash-card:hover,
+.kpi-card:hover,
+.action-card:hover,
+.insight-card:hover,
+.leaderboard-card:hover,
+.challenge-card:hover,
+.pledge-card:hover,
+.tips-card:hover {
+  border-color: var(--border2);
+  box-shadow: 0 1px 0 rgba(255, 255, 255, 0.05) inset, var(--glow), var(--shadow);
+}
+
+.calc-progress,
+.chart-toggle,
+.activity-item,
+.lb-item,
+.challenge-item,
+.pledge-option,
+.tip-item,
+.pill,
+.filter-btn {
+  background: rgba(7, 18, 16, 0.72);
+}
+
+.btn-primary:hover,
+.btn-ghost:hover,
+.nav-cta:hover {
+  filter: saturate(1.06);
+}
+
+canvas {
+  max-width: 100%;
+}
+
+.section-header h2,
+.card-header h4,
+.action-title,
+.insight-title,
+.leaderboard-card h4,
+.challenge-card h4,
+.pledge-card h4,
+.tips-card h4 {
+  letter-spacing: 0;
+}
+
+@media (max-width: 1180px) {
+  .hero-content {
+    flex-basis: 560px;
+  }
+
+  .hero-visual {
+    flex-basis: 380px;
+    min-width: 300px;
+  }
+
+  .dp1 {
+    right: -52px;
+  }
+
+  .dp2 {
+    left: -58px;
+  }
+
+  .dp3 {
+    right: -58px;
+  }
+}
+
+@media (max-width: 1024px) {
+  .nav-inner {
+    gap: 14px;
+  }
+
+  .nav-link {
+    padding-inline: 9px;
+  }
+
+  .nav-cta {
+    padding-inline: 14px;
+  }
+
+  .hero-title {
+    max-width: 10ch;
+  }
+
+  .earth-container {
+    transform: translateX(12px);
+  }
+
+  .dp-label {
+    font-size: 11px;
+    padding-inline: 8px;
+  }
+}
+
+@media (max-width: 900px) {
+  html {
+    scroll-padding-top: 72px;
+  }
+
+  .nav-inner {
+    justify-content: space-between;
+  }
+
+  .nav-cta {
+    display: none;
+  }
+
+  .hero {
+    min-height: auto;
+    padding-bottom: 72px;
+  }
+
+  .hero-title {
+    max-width: none;
+  }
+
+  .hero-sub {
+    margin-inline: auto;
+  }
+
+  .hero-stats {
+    flex-wrap: wrap;
+  }
+
+  .stat-divider {
+    display: none;
+  }
+
+  .progress-steps {
+    gap: 10px;
+  }
+
+  .prog-step {
+    min-width: 44px;
+  }
+}
+
+@media (max-width: 720px) {
+  section {
+    padding: 76px 18px;
+  }
+
+  .section-header {
+    margin-bottom: 42px;
+  }
+
+  .hero {
+    padding: 104px 18px 64px;
+  }
+
+  .hero-actions {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .hero-actions .btn-primary,
+  .hero-actions .btn-ghost {
+    justify-content: center;
+    width: 100%;
+  }
+
+  .calc-progress {
+    padding-inline: 18px;
+  }
+
+  .progress-steps {
+    align-items: flex-start;
+  }
+
+  .prog-dot {
+    width: 34px;
+    height: 34px;
+    font-size: 16px;
+  }
+
+  .select-pills,
+  .actions-filter {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .pill,
+  .filter-btn {
+    width: 100%;
+    padding-inline: 10px;
+    white-space: normal;
+  }
+
+  .card-header,
+  .action-bottom,
+  .footer-bottom {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .chart-toggle {
+    margin-top: 12px;
+  }
+
+  .insights-grid,
+  .actions-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 480px) {
+  .hero-title {
+    font-size: 38px;
+    line-height: 1.05;
+  }
+
+  .hero-sub,
+  .section-header p {
+    font-size: 16px;
+  }
+
+  .hero-stats {
+    align-items: stretch;
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .stat-pill {
+    align-items: center;
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 12px;
+  }
+
+  .calc-step {
+    padding: 24px 16px;
+  }
+
+  .step-nav,
+  .result-cta-group {
+    align-items: stretch;
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .step-nav .btn-primary,
+  .step-nav .btn-ghost,
+  .step-next,
+  .result-cta-group .btn-primary,
+  .result-cta-group .btn-ghost,
+  .pledge-btn {
+    justify-content: center;
+    width: 100%;
+  }
+
+  .dash-kpis {
+    grid-template-columns: 1fr;
+  }
+
+  .impact-summary {
+    padding: 24px 16px;
+  }
+
+  .impact-stats {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .footer-links {
+    flex-direction: column;
+  }
+}
