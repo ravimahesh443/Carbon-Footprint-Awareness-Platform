@@ -1,0 +1,41 @@
+{
+  "name": "ecotrace-carbon-footprint-platform",
+  "version": "1.0.0",
+  "description": "Carbon Footprint Awareness Platform — track, understand and reduce your CO2 emissions",
+  "main": "index.html",
+  "scripts": {
+    "test": "jest --coverage --verbose",
+    "test:watch": "jest --watch",
+    "test:ci": "jest --coverage --ci --forceExit",
+    "serve": "npx serve ."
+  },
+  "jest": {
+    "testEnvironment": "node",
+    "coverageDirectory": "coverage",
+    "collectCoverageFrom": [
+      "js/calculator.core.js"
+    ],
+    "coverageThreshold": {
+      "global": {
+        "functions": 90,
+        "lines": 90
+      }
+    },
+    "testMatch": [
+      "**/tests/**/*.test.js",
+      "**/tests/**/*.spec.js"
+    ]
+  },
+  "keywords": [
+    "carbon-footprint",
+    "climate",
+    "sustainability",
+    "eco",
+    "environment"
+  ],
+  "author": "EcoTrace Team",
+  "license": "MIT",
+  "devDependencies": {
+    "jest": "^29.7.0"
+  }
+}
